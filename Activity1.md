@@ -169,7 +169,6 @@ Let `V` be the number of vertices and `E` the number of edges in the graph.
 
 Both BFS and DFS visit every vertex once and examine every edge once (twice for an undirected graph, but the constant is absorbed by Big-O), so:
 
-|-----------|----------------------------------|-------------------------------------|
 | BFS       | **O(V + E)**                     | O(V²)                               |
 | DFS       | **O(V + E)**                     | O(V²)                               |
 
